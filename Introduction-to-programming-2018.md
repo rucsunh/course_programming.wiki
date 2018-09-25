@@ -6,3 +6,5 @@
 * 如何学好这门课程
 ### 讲义下载：
 ### 编程环境：
+* Windows系统：建议[Dev C++](https://sourceforge.net/projects/orwelldevcpp/?source=directory)
+* Mac系统：[建议XCode](https://developer.apple.com/xcode/)
