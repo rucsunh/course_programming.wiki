@@ -23,3 +23,9 @@
 * [编程准备](https://github.com/rucsunh/course_programming/blob/master/slides/Programming02_prepare.pptx)
 ## 课后复习
 * 在IDE环境下编写并运行最简单的程序，输出简单信息。
+### 编程注意事项
+* 语法需要正确，一切都是英文（千万不要引入中文符号）
+* 语句需要正确：（1）有个别地方多加了;（return 0后面忘记加;） （2）大小写不要写错
+* 一般软件（CB Dev）都有三个命令： Compile、Run、Compile & Run，执行的时候可以直接点击Compile & Run
+* 报错时候，点击报错语句，在代码程序上会显示问题在哪一行，甚至error语句有时候还会告诉是什么错误
+* 遇到问题上网找答案、多讨论、多提问……
