@@ -21,3 +21,5 @@
 * 计算机解题步骤
 ### 讲义下载
 * [编程准备](https://github.com/rucsunh/course_programming/blob/master/slides/Programming02_prepare.pptx)
+##课后复习
+* 在IDE环境下编写并运行最简单的程序，输出简单信息。
