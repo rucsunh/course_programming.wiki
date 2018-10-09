@@ -10,3 +10,5 @@
 ### 编程环境：
 * Windows系统：建议[Dev C++](https://sourceforge.net/projects/orwelldevcpp/?source=directory)
 * Mac系统：建议[XCode](https://developer.apple.com/xcode/)
+### 课程题库：
+[YOJ(仅限校内访问)](http://202.112.113.8/problemlist.php)
