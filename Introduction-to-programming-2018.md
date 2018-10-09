@@ -5,7 +5,8 @@
 * 了解计算思维
 * 如何学好这门课程
 ### 讲义下载：
-*[课程介绍](https://github.com/rucsunh/course_programming/blob/master/slides/Programming00_intro.pptx)
+* [课程介绍](https://github.com/rucsunh/course_programming/blob/master/slides/Programming00_intro.pptx)
+* [introduction](https://github.com/rucsunh/course_programming/blob/master/slides/Programming01_basic.pptx)
 ### 编程环境：
 * Windows系统：建议[Dev C++](https://sourceforge.net/projects/orwelldevcpp/?source=directory)
 * Mac系统：建议[XCode](https://developer.apple.com/xcode/)
