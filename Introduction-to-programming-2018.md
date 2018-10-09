@@ -4,6 +4,7 @@
 * 程序设计的基本概念
 * 了解计算思维
 * 如何学好这门课程
+* 理解计算机系统
 ### 讲义下载：
 * [课程介绍](https://github.com/rucsunh/course_programming/blob/master/slides/Programming00_intro.pptx)
 * [introduction](https://github.com/rucsunh/course_programming/blob/master/slides/Programming01_basic.pptx)
