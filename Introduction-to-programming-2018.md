@@ -43,5 +43,4 @@
 * 分支控制语句：逻辑表达式、N-S图表示法
 * 循环控制语句：循环的语句格式
 ### 讲义下载：[control_statement](https://github.com/rucsunh/course_programming/blob/master/slides/Programming04_control_statement.pptx)
-## 上机
-YOJ可做题目：1001-1026,1028,1029,1031
+## 上机: YOJ可做题目：1001-1026,1028,1029,1031
