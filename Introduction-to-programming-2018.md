@@ -42,4 +42,6 @@
 * 逻辑思维与计算机解题：将真实问题转换为逻辑操作，掌握枚举法。
 * 分支控制语句：逻辑表达式、N-S图表示法
 * 循环控制语句：循环的语句格式
-### 讲义下载：
+### 讲义下载：[control_statement](https://github.com/rucsunh/course_programming/blob/master/slides/Programming04_control_statement.pptx)
+## 上机
+YOJ可做题目：1001-1026,1028,1029,1031
