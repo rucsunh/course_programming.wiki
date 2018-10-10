@@ -36,4 +36,4 @@
 * 调用数学函数进行表达式计算
 * YOJ 1001、1006、1007、1011
 * 上机提高要求 1003-1011
-## 第一次上机问题总结：
+## 第一次上机：[问题总结](https://github.com/rucsunh/course_programming/blob/master/practice/week01_Q%26A.pdf)
