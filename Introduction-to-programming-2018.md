@@ -29,7 +29,7 @@
 * 一般软件（CB Dev）都有三个命令： Compile、Run、Compile & Run，执行的时候可以直接点击Compile & Run
 * 报错时候，点击报错语句，在代码程序上会显示问题在哪一行，甚至error语句有时候还会告诉是什么错误
 * 遇到问题上网找答案、多讨论、多提问……
-# 第3、4讲 9月26日/10月8日 数据类型、变量、格式化输入输出
+# 第3讲 9月26日/10月8日 数据类型、变量、格式化输入输出
 介绍程序设计的基本概念，包括数据类型、变量与常量；介绍C语言的格式化输入输出函数printf/scanf
 ### 讲义下载：[Datatype&variable](https://github.com/rucsunh/course_programming/blob/master/slides/Programming03_type%26variable.pptx)
 ### 上机作业：
